@@ -1,0 +1,32 @@
+﻿body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Montserrat', sans-serif;
+}
+.table-section{
+    display:flex;
+    gap:1rem;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    padding:1rem;
+}
+.title{
+    font-weight:600;
+}
+.search-input {
+    width: 100%;
+    padding: 12px 15px;
+    border: 1px solid;
+    border-radius: 0.5rem;
+}
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: left;
+}
